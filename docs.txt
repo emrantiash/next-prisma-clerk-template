@@ -1,0 +1,13 @@
+npx create-next-app@latest my-crud
+
+layout => html > suppressHydrationWarning
+
+Prisma :: 
+npm install prisma @types/pg --save-dev
+npm install @prisma/client @prisma/adapter-pg pg dotenv
+
+npm install date-fns lucide-react
+
+Shadcn ::
+npm install shadcn@latest
+npx shadcn@latest init
