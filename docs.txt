@@ -6,8 +6,51 @@ Prisma ::
 npm install prisma @types/pg --save-dev
 npm install @prisma/client @prisma/adapter-pg pg dotenv
 
+npx prisma init --output ../app/generated/prisma
+
+create project and database and model schema 
+
+# Run this in your terminal to migrate your database
+npx prisma migrate dev --name init
+
+# Run this in your terminal to generate your Prisma Client
+npx prisma generate
+
+# prisma utility 
+add prisma.ts file in lib folder  add code 
+
+date-fns , lucide-react ::
 npm install date-fns lucide-react
+
+
 
 Shadcn ::
 npm install shadcn@latest
 npx shadcn@latest init
+
+npx shadcn@latest add button card input textarea badge avatar dropdown-menu sonner 
+
+Layout ::
+add Inter  font to 
+
+CLerk ::
+npm install @clerk/nextjs
+
+.env => api + secret key 
+
+add proxy.ts file 
+
+## add toogle background
+
+## sync clerk and prisma postgre
+add sync-ures.ts file 
+
+
+
+
+
+
+#migration
+npx prisma migrate dev --name init
+npx prisma generate
+
